@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #f5f5f5;
+}
+
+.container {
+  padding: 16px;
+  max-width: 400px;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 20px;
+  color: #1da1f2;
+}
+
+h2 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.section.hidden {
+  display: none;
+}
+
+.description {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+code {
+  background: #f0f0f0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+input[type="file"] {
+  width: 100%;
+  padding: 8px;
+  border: 2px dashed #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input[type="file"]:hover {
+  border-color: #1da1f2;
+}
+
+.status-text {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #666;
+}
+
+.status-text.error {
+  color: #e0245e;
+}
+
+.status-text.success {
+  color: #17bf63;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #1991db;
+}
+
+.btn-secondary {
+  background: #e8e8e8;
+  color: #333;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #ddd;
+}
+
+.btn-danger {
+  background: #e0245e;
+  color: #fff;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #c91e54;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e8e8e8;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #1da1f2;
+  width: 0%;
+  transition: width 0.3s;
+}
+
+.progress-text {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+}
+
+.status-breakdown {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.status-breakdown .stat {
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #f0f0f0;
+}
+
+.current-account {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #666;
+}
+
+.filter-group {
+  margin-bottom: 12px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: #666;
+}
+
+.filter-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.results-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.result-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.result-item:last-child {
+  border-bottom: none;
+}
+
+.result-item a {
+  color: #1da1f2;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.result-item a:hover {
+  text-decoration: underline;
+}
+
+.result-item .meta {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.result-item .status-badge {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.status-badge.active {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-badge.never_posted {
+  background: #fff3e0;
+  color: #ef6c00;
+}
+
+.status-badge.private {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.status-badge.suspended {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.status-badge.deactivated {
+  background: #fce4ec;
+  color: #ad1457;
+}
+
+.status-badge.failed {
+  background: #fff8e1;
+  color: #f57f17;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 20px;
+  color: #999;
+}

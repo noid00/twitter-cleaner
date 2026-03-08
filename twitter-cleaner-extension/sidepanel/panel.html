@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twitter Cleaner</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Twitter Cleaner</h1>
+    </header>
+
+    <section id="upload-section" class="section">
+      <h2>Load Following Data</h2>
+      <p class="description">Upload your <code>following.js</code> file from your Twitter data export.</p>
+      <input type="file" id="file-input" accept=".js">
+      <div id="file-status" class="status-text"></div>
+    </section>
+
+    <section id="controls-section" class="section hidden">
+      <h2>Scraper Controls</h2>
+      <div class="button-group">
+        <button id="btn-start" class="btn btn-primary">Start</button>
+        <button id="btn-pause" class="btn btn-secondary" disabled>Pause</button>
+        <button id="btn-stop" class="btn btn-danger" disabled>Stop</button>
+      </div>
+    </section>
+
+    <section id="progress-section" class="section hidden">
+      <h2>Progress</h2>
+      <div class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <div id="progress-text" class="progress-text">0 / 0</div>
+      <div id="status-breakdown" class="status-breakdown"></div>
+      <div id="current-account" class="current-account"></div>
+    </section>
+
+    <section id="results-section" class="section">
+      <h2>Results</h2>
+      <div class="filter-group">
+        <label>Filter by status:</label>
+        <select id="status-filter">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="never_posted">Never Posted</option>
+          <option value="private">Private</option>
+          <option value="suspended">Suspended</option>
+          <option value="deactivated">Deactivated</option>
+          <option value="failed">Failed</option>
+        </select>
+      </div>
+      <div id="results-list" class="results-list"></div>
+    </section>
+
+    <section id="export-section" class="section">
+      <h2>Export</h2>
+      <div class="button-group">
+        <button id="btn-export-json" class="btn btn-secondary">Export JSON</button>
+        <button id="btn-export-csv" class="btn btn-secondary">Export CSV</button>
+      </div>
+    </section>
+
+    <section id="danger-section" class="section">
+      <h2>Data Management</h2>
+      <button id="btn-clear" class="btn btn-danger">Clear All Data</button>
+    </section>
+  </div>
+
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

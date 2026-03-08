@@ -1,0 +1,7 @@
+# Public repo allowlist: ignore everything unless explicitly unignored below.
+*
+
+!.gitignore
+!README.md
+!twitter-cleaner-extension/
+!twitter-cleaner-extension/**
